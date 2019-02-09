@@ -11,8 +11,8 @@ File: **BaseVotes.xml**
 
 ## Admin Commands
 
-| Command       | Arguments                  | Access | Description                                               |
-| ------------- | -------------------------- | ------ | --------------------------------------------------------- |
-| `sm vote`     | \<question\> [options] ... | Vote   | Starts a vote                                             |
-| `sm voteban`  | \<target\>                 | Vote   | Starts a vote to temporarily ban a player from the server |
-| `sm votekick` | \<target\>                 | Vote   | Starts a vote to kick a player from the server            |
+| Command       | Arguments (_\<required\> [optional]_) | Access | Description                                               |
+| ------------- | ------------------------------------- | ------ | --------------------------------------------------------- |
+| `sm vote`     | \<question\> [options] ...            | Vote   | Starts a vote                                             |
+| `sm voteban`  | \<target\>                            | Vote   | Starts a vote to temporarily ban a player from the server |
+| `sm votekick` | \<target\>                            | Vote   | Starts a vote to kick a player from the server            |
