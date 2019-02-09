@@ -2,6 +2,6 @@ Adds miscellaneous player admin commands.
 
 ## Admin Commands
 
-| Command   | Arguments  | Access | Description    |
-| --------- | ---------- | ------ | -------------- |
-| `sm slay` | \<target\> | Slay   | Kills a player |
+| Command   | Arguments (_\<required\> [optional]_) | Access | Description    |
+| --------- | ------------------------------------- | ------ | -------------- |
+| `sm slay` | \<target\>                            | Slay   | Kills a player |
