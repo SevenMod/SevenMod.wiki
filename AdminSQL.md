@@ -1,0 +1,1 @@
+Loads admin users from a SQL database.
