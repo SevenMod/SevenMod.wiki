@@ -25,5 +25,6 @@
 * [BaseVotes](BaseVotes)
 * [BloodMoon](BloodMoon)
 * [PlayerCommands](PlayerCommands)
+* [PlayerLog](PlayerLog)
 * [ReservedSlots](ReservedSlots)
 * [ServerShutdown](ServerShutdown)
